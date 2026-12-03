@@ -1,2 +1,3 @@
+https://readme-typing-svg.demolab.com/demo/?color=F7155B&center=true&lines=I+love+you+so+much.;Even+if+it+hurts.;I'll+stay+by+your+side.;Forever.
 $\color{#f6f0ff}{\text{i love you.}}$
 <img width="465" height="453" alt="Screenshot_2026_1202_171728" src="https://github.com/user-attachments/assets/6b697733-8315-46f9-9a23-a0e7aa0cfa0d" />
