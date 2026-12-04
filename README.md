@@ -1,7 +1,7 @@
 <img width="1000" height="100" alt="tumblr_ccdd11fd28d0f5ade1a047d536d70561_97282a50_1280" src="https://github.com/user-attachments/assets/88b92728-6f7f-4e66-bfa4-f5dbbe0132a8" />
 
 <img width="560" height="196" alt="Untitled256_20261204210909" src="https://github.com/user-attachments/assets/37daf41a-00c1-42ba-bb68-ea63af6bae9c" />
-<img width="700" height="44" alt="tumblr_b6a388d819589ef0b58ad4c154cf5e02_09d209cc_1280" src="https://github.com/user-attachments/assets/281fb7ca-9e75-413a-bbed-9373a3847b31" />
+<img width="560" height="196" alt="IMG_20261204_210549" src="https://github.com/user-attachments/assets/7468032e-74d0-469e-9c3a-3b91b9ae5ae1" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7155B&center=true&width=435&lines=I+love+you+so+much.;Even+if+it+hurts.;I'll+stay+by+your+side.;Forever.)](https://git.io/typing-svg)
 
