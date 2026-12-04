@@ -9,6 +9,10 @@
 
 
 <img width="1280" height="249" alt="tumblr_43e9c9fc00b9ecd938d1be1755ce85b7_44ac69c4_1280" src="https://github.com/user-attachments/assets/34c16a58-780e-4dd3-9b37-5d5db9bce9cf" />
+
+
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Mogra&pause=1000&color=900948&center=true&width=435&lines=Of+course+you+feel+something%2C;when+you+see+me+around.;You+depend+on+me.;You+NEED+me.;You+don't+need+to+deny+it.;I'm+right+HERE.)](https://git.io/typing-svg)
 <img width="1280" height="11" alt="tumblr_40e9cdf2071f5145460c775b53cea038_395b188b_1280" src="https://github.com/user-attachments/assets/244363f5-4c47-4e13-8832-498e0be33c01" />
 
 <img width="560" height="196" alt="IMG_20261204_210549" src="https://github.com/user-attachments/assets/7468032e-74d0-469e-9c3a-3b91b9ae5ae1" />
