@@ -18,6 +18,6 @@
 <img width="560" height="196" alt="IMG_20261204_210549" src="https://github.com/user-attachments/assets/7468032e-74d0-469e-9c3a-3b91b9ae5ae1" />
 <img width="1000" height="100" alt="tumblr_bca766d2bdc7e284f1fb49dd783982ce_33c84837_1280" src="https://github.com/user-attachments/assets/bf6a82c2-5755-4115-b529-8a6f9d2a58e3" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=90193E&width=435&separator=%3C&lines=A+W+A+R+D+S+;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Times+New+Roman&pause=1000&color=370A18&center=true&width=435&separator=%3C&lines=A+W+A+R+D+S+;)](https://git.io/typing-svg)
 
 <img width="620" height="96" alt="IMG_20261205_123739" src="https://github.com/user-attachments/assets/a093afdd-f782-4f4e-b8e9-ff182ded5d65" />
